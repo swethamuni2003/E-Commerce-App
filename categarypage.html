@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categories - SWEE HUB</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    nav ul li a.active {
+      background: #f1c40f;
+      color: black;
+      font-weight: bold;
+    }
+    .card {
+      text-decoration: none;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Categories - SWEE HUB</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="categories.html">Categories</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="container">
+    <h2>Explore Our Categories</h2>
+    <div class="grid">
+      <a href="mobiles.html" class="card">
+        <h3>Mobiles</h3>
+        <p>Latest smartphones at the best prices.</p>
+      </a>
+      <a href="laptops.html" class="card">
+        <h3>Laptops</h3>
+        <p>High-performance laptops for work & play.</p>
+      </a>
+      <a href="washing-machines.html" class="card">
+        <h3>Washing Machines</h3>
+        <p>Efficient washing machines for your home.</p>
+      </a>
+      <a href="microwaves.html" class="card">
+        <h3>Microwaves</h3>
+        <p>Smart microwaves for quick cooking.</p>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 SWEE HUB | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const navLinks = document.querySelectorAll("nav ul li a");
+    const currentPage = window.location.pathname.split("/").pop();
+    navLinks.forEach(link => {
+      if(link.getAttribute("href") === currentPage) {
+        link.classList.add("active");
+      }
+    });
+  </script>
+</body>
+</html>
